@@ -12,7 +12,7 @@ only while a broad crowd is arriving — at least 22 distinct buyers in
 a 14-slot tape window, price up at least 27% and near the window peak,
 late-window net flow at least 1.15x the early half, sellers present
 but absorbed (sold flow 8%..45% of bought), no whale dominating.
-Size is an equity-scaled ladder (63.8% of equity, ramping cap 13 SOL)
+Size is an equity-scaled ladder (65% of equity, ramping cap 13 SOL)
 opened with a fifth of target and topped up while flow holds and the
 holding is not underwater; proven winners may ladder to 1.8x target.
 Quarters are banked at +30%, +60%, +100% and +180% of cost, half the

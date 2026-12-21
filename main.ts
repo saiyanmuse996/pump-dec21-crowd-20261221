@@ -11,7 +11,7 @@
 // band and coin age in 15..600 slots. At most three attempts per
 // coin, with a 100-slot cooldown after an exit.
 //
-// Sizing: target stake is 63.8% of equity, floored at 1 SOL, under a
+// Sizing: target stake is 65% of equity, floored at 1 SOL, under a
 // ceiling starting at 6 SOL that ramps as equity passes 12 SOL (hard
 // cap 13). A position opens at a fifth of target and ladders up in
 // later batches while tape flow is not collapsing (net above -2 SOL),
@@ -48,7 +48,7 @@ const CFG = {
   tapeWindow: 14,
   reserveMin: 12,
   reserveMax: 33.5,
-  equityShare: 0.638,
+  equityShare: 0.65,
   openingSlice: 0.2,
   stopLoss: 0.27,
   trailGiveback: 0.45,
